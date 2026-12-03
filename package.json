@@ -1,0 +1,113 @@
+{
+  "name": "form-error-bridge",
+  "version": "0.1.0",
+  "description": "Turn API validation errors into accessible inline field messages and a form error summary. Adapters for RFC 9457, JSON:API, Laravel/Rails, Django REST Framework, FastAPI and Zod, plus a React Hook Form bridge.",
+  "keywords": [
+    "form",
+    "validation",
+    "server-errors",
+    "api-errors",
+    "react-hook-form",
+    "zod",
+    "problem-details",
+    "rfc9457",
+    "json-api",
+    "laravel",
+    "django-rest-framework",
+    "fastapi",
+    "accessibility",
+    "a11y",
+    "error-summary"
+  ],
+  "author": {
+    "name": "Afshin Haghighatnia",
+    "email": "afshin.hagigat@gmail.com",
+    "url": "https://afshin.dev"
+  },
+  "license": "MIT",
+  "homepage": "https://afshinhaghighat.github.io/form-error-bridge/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/form-error-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afshinhaghighat/form-error-bridge/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./react-hook-form": {
+      "import": {
+        "types": "./dist/react-hook-form.d.ts",
+        "default": "./dist/react-hook-form.js"
+      },
+      "require": {
+        "types": "./dist/react-hook-form.d.cts",
+        "default": "./dist/react-hook-form.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke-test.mjs",
+    "demo:dev": "vite --config demo/vite.config.ts",
+    "demo:build": "vite build --config demo/vite.config.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-hook-form": "^7.40.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-hook-form": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

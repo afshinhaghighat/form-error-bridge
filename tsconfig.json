@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": false,
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "types": [
+      "node",
+      "@testing-library/jest-dom"
+    ],
+    "noEmit": true,
+    "paths": {
+      "form-error-bridge": [
+        "./src/index.ts"
+      ],
+      "form-error-bridge/react-hook-form": [
+        "./src/react-hook-form/index.tsx"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "test",
+    "demo/src",
+    "demo/vite.config.ts",
+    "tsup.config.ts",
+    "vitest.config.ts"
+  ]
+}
