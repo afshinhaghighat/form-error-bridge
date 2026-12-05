@@ -22,8 +22,8 @@
   --focus: #334155;
   --shadow: 0 1px 0 rgba(15, 23, 42, 0.04), 0 10px 30px -18px rgba(15, 23, 42, 0.32);
   --radius: 16px;
-  --serif: 'Playfair Display', Georgia, serif;
-  --sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --display: 'Roboto', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   color-scheme: light;
 }
@@ -75,7 +75,7 @@ body {
 
 a { color: var(--accent); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.015em; line-height: 1.15; margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; margin: 0; }
 code, pre, .mono { font-family: var(--mono); }
 .inline-code { background: var(--paper-2); border: 1px solid var(--line); padding: 0.05em 0.4em; border-radius: 6px; font-size: 0.86em; }
 .muted { color: var(--ink-3); }
@@ -106,7 +106,7 @@ code, pre, .mono { font-family: var(--mono); }
 .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; padding: 72px 0 40px; }
 .kicker { font-family: var(--sans); font-weight: 600; font-size: 0.76rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pen); margin: 0 0 12px; }
 .hero h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); }
-.hero h1 em { font-style: italic; font-weight: 500; color: var(--pen); text-decoration: underline wavy color-mix(in srgb, var(--pen) 55%, transparent); text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.hero h1 em { font-style: italic; font-weight: 700; color: var(--pen); text-decoration: underline wavy color-mix(in srgb, var(--pen) 55%, transparent); text-decoration-thickness: 2px; text-underline-offset: 8px; }
 .hero-lede { font-size: 1.08rem; color: var(--ink-2); max-width: 58ch; margin: 18px 0 22px; }
 .install { display: inline-flex; align-items: center; gap: 8px; background: var(--code-bg); color: var(--code-ink); padding: 8px 8px 8px 16px; border-radius: 12px; font-family: var(--mono); box-shadow: var(--shadow); }
 .install code::before { content: '$ '; color: var(--spark); }
@@ -114,7 +114,7 @@ code, pre, .mono { font-family: var(--mono); }
 .copy:hover { background: rgba(255, 255, 255, 0.16); }
 .hero-cta { display: flex; gap: 10px; margin: 22px 0 28px; flex-wrap: wrap; }
 .stats { display: flex; gap: 28px; list-style: none; padding: 0; margin: 0; color: var(--ink-2); font-size: 0.92rem; flex-wrap: wrap; }
-.stats strong { display: block; font-family: var(--serif); font-size: 1.7rem; color: var(--ink); line-height: 1.1; }
+.stats strong { display: block; font-family: var(--display); font-size: 1.7rem; color: var(--ink); line-height: 1.1; }
 
 .hero-art { position: relative; display: grid; grid-template-columns: 1fr; gap: 0; }
 .art-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; }
@@ -130,7 +130,7 @@ code, pre, .mono { font-family: var(--mono); }
 .art-form label { font-weight: 600; font-size: 0.85rem; }
 .art-form small { color: var(--pen); font-size: 0.8rem; }
 .art-summary { display: grid; gap: 2px; border: 2px solid var(--pen-line); background: var(--pen-soft); border-radius: 10px; padding: 10px 12px; margin-bottom: 6px; font-size: 0.82rem; }
-.art-summary b { color: var(--pen); font-family: var(--serif); font-size: 0.95rem; }
+.art-summary b { color: var(--pen); font-family: var(--display); font-size: 0.95rem; }
 .art-summary span { text-decoration: underline; color: var(--pen); }
 .art-summary span:last-child { text-decoration: none; color: var(--ink-2); }
 .art-input { border: 1.5px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; font-size: 0.9rem; background: var(--paper); }
@@ -201,7 +201,7 @@ select { padding: 6px 8px; }
 .field input:hover { border-color: var(--ink-3); }
 .field input[aria-invalid='true'] { border-color: var(--pen); background: color-mix(in srgb, var(--pen-soft) 55%, var(--paper)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pen) 14%, transparent); }
 .group { border: 1px dashed var(--line-strong); border-radius: 14px; padding: 10px 16px 8px; margin: 2px 0 14px; }
-.group legend { font-family: var(--serif); font-weight: 700; padding: 0 6px; }
+.group legend { font-family: var(--display); font-weight: 700; padding: 0 6px; }
 .item .remove { margin-top: 27px; }
 .error { color: var(--pen); font-size: 0.84rem; margin: 0; display: flex; gap: 6px; align-items: baseline; animation: rise 0.18s ease-out; }
 p.error::before { content: '!'; flex: none; display: inline-grid; place-items: center; width: 15px; height: 15px; border-radius: 50%; background: var(--pen); color: var(--surface); font: 700 10px var(--sans); transform: translateY(2px); }
@@ -210,7 +210,7 @@ ul.error { display: block; padding-left: 18px; }
 .actions { display: flex; gap: 10px; margin-top: 16px; }
 
 .summary { border: 2px solid var(--pen-line); background: var(--pen-soft); border-radius: 14px; padding: 14px 18px; margin: 10px 0 18px; animation: rise 0.2s ease-out; }
-.summary h3, .summary .summary-title { color: var(--pen); font-family: var(--serif); font-size: 1.1rem; margin: 0 0 6px; font-weight: 700; }
+.summary h3, .summary .summary-title { color: var(--pen); font-family: var(--display); font-size: 1.1rem; margin: 0 0 6px; font-weight: 700; }
 .summary ul { margin: 0; padding-left: 18px; }
 .summary li { margin: 2px 0; }
 .summary a { color: var(--pen); font-weight: 600; }
@@ -242,7 +242,7 @@ ul.error { display: block; padding-left: 18px; }
 .format-tab { text-align: left; border: 0; border-right: 1px solid var(--line); background: transparent; padding: 12px 14px; cursor: pointer; color: var(--ink-2); }
 .format-tab:last-child { border-right: 0; }
 .format-tab.is-on { background: var(--surface); color: var(--ink); box-shadow: inset 0 -3px 0 var(--pen); }
-.ft-name { display: block; font-family: var(--serif); font-weight: 700; font-size: 1rem; }
+.ft-name { display: block; font-family: var(--display); font-weight: 700; font-size: 1rem; }
 .ft-sub { display: block; font-size: 0.74rem; color: var(--ink-3); }
 .format-stage { display: grid; grid-template-columns: minmax(0, 1fr) 110px minmax(0, 1fr); gap: 14px; padding: 22px; align-items: center; }
 .format-arrow { display: grid; justify-items: center; gap: 6px; font-size: 0.78rem; }
@@ -251,7 +251,7 @@ ul.error { display: block; padding-left: 18px; }
 .field-chips { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
 .field-chips li { display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
 .field-chips li span { color: var(--pen); font-size: 0.9rem; }
-.format-note { font-size: 0.86rem; color: var(--ink-2); margin: 0; font-style: italic; font-family: var(--serif); }
+.format-note { font-size: 0.86rem; color: var(--ink-2); margin: 0; font-style: italic; }
 
 /* ── Path lab ────────────────────────────────────────── */
 .lab { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 22px; box-shadow: var(--shadow); display: grid; gap: 14px; }
@@ -260,7 +260,7 @@ ul.error { display: block; padding-left: 18px; }
 .lab-out { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .out-card { border: 1px solid var(--line); background: var(--paper); border-radius: 14px; padding: 14px; min-width: 0; }
 .big-code { font: 500 1.05rem var(--mono); margin: 0; word-break: break-all; }
-.big-code.serif { font-family: var(--serif); font-size: 1.2rem; }
+.big-code.human { font-family: var(--display); font-size: 1.2rem; }
 .segments { display: flex; flex-wrap: wrap; gap: 6px; }
 .seg { font: 500 0.85rem var(--mono); padding: 3px 9px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); }
 .seg.idx { background: var(--pen-soft); color: var(--pen); }
@@ -344,4 +344,4 @@ pre.code { max-width: 100%; }
 .area input, .area textarea, .lab-input input { font-weight: 400; }
 .install code { white-space: nowrap; }
 @media (max-width: 380px) { .install { font-size: 0.85rem; } }
-h1, h2, h3, .stats strong, .big-code.serif { font-variant-numeric: lining-nums; }
+h1, h2, h3, .stats strong, .big-code.human { font-variant-numeric: lining-nums; }
