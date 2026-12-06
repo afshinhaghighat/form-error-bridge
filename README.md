@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/afshinhaghighat/form-error-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/form-error-bridge/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/afshinhaghighat/form-error-bridge)](./LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-live-d1462f)](https://afshinhaghighat.github.io/form-error-bridge/)
+[![Live demo](https://img.shields.io/badge/demo-live-e11d48)](https://afshinhaghighat.github.io/form-error-bridge/)
 
 **Turn API validation errors into accessible inline field messages and an error summary.**
 

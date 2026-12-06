@@ -40,7 +40,7 @@ export function PathLab() {
         </div>
         <div className="out-card">
           <p className="col-label">Summary label</p>
-          <p className="big-code serif">{formLevel ? 'Form' : humanizePath(normalized!)}</p>
+          <p className="big-code human">{formLevel ? 'Form' : humanizePath(normalized!)}</p>
         </div>
       </div>
       <p className="hint">
