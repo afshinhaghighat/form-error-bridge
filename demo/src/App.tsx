@@ -67,7 +67,7 @@ export function App() {
             <strong>form-error-bridge</strong> · MIT licensed · made by <a href="https://afshin.dev">Afshin Haghighatnia</a>
           </p>
           <p>
-            <a href={REPO}>Source</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Reference</a> · <a href="https://www.npmjs.com/package/form-error-bridge">npm</a> · <a href={`${REPO}/blob/main/CHANGELOG.md`}>Changelog</a>
+            <a href={REPO}>Source</a> · <a href={`${REPO}/blob/main/docs/reference.md`}>Reference</a> · <a href="https://www.npmjs.com/package/form-error-bridge">npm</a> · <a href={`${REPO}/blob/main/CHANGELOG.md`}>Changelog</a> · Icons by <a href="https://lucide.dev">Lucide</a>
           </p>
         </div>
       </footer>
