@@ -78,7 +78,10 @@
     "smoke": "node scripts/smoke-test.mjs",
     "demo:dev": "vite --config demo/vite.config.ts",
     "demo:build": "vite build --config demo/vite.config.ts",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "changeset": "changeset",
+    "version-packages": "node scripts/version.mjs",
+    "release": "node scripts/release.mjs"
   },
   "peerDependencies": {
     "react": ">=18",
@@ -93,6 +96,8 @@
     }
   },
   "devDependencies": {
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.14",
