@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { MoveRight } from 'lucide-react';
 import { bridgeErrors } from 'form-error-bridge';
 import * as fx from '../../../test/fixtures/payloads';
 import { Code, MiniSummary } from '../ui';
@@ -37,7 +38,7 @@ export function Formats() {
           <pre className="code tall">{JSON.stringify(f.payload, null, 2)}</pre>
         </div>
         <div className="format-arrow" aria-hidden="true">
-          <svg viewBox="0 0 64 24"><path d="M2 12h52M44 4l10 8-10 8" /></svg>
+          <MoveRight size={40} strokeWidth={2.25} />
           <span><Code>{result.adapter}</Code></span>
         </div>
         <div className="format-col">
