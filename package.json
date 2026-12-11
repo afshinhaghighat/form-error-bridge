@@ -1,6 +1,6 @@
 {
   "name": "form-error-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn API validation errors into accessible inline field messages and a form error summary. Adapters for RFC 9457, JSON:API, Laravel/Rails, Django REST Framework, FastAPI and Zod, plus a React Hook Form bridge.",
   "keywords": [
     "form",
