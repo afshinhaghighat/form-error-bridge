@@ -1,14 +1,8 @@
 # Changelog
 
-All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/).
+All notable changes to this project are recorded here, one entry per release. Versions follow [Semantic Versioning](https://semver.org): fixes are patch releases and new features are minor releases. While the version is 0.x, breaking changes bump the minor version and are marked **Breaking:**. How releases are made is described in [RELEASING.md](RELEASING.md).
 
-## [Unreleased]
-
-### Changed
-
-- Demo: refreshed color palette and typography.
-
-## [0.1.0] - 2026-12-03
+## [0.1.0](https://github.com/afshinhaghighat/form-error-bridge/releases/tag/v0.1.0) - 2026-12-03
 
 ### Added
 
@@ -22,6 +16,3 @@ All notable changes to this project are documented here. The format follows [Kee
 - `readErrorBody()` for reading `fetch` responses safely.
 - React Hook Form integration (`form-error-bridge/react-hook-form`): `useFormErrorBridge`, `applyServerErrors`, `<ErrorSummary>` and `<FieldError>`, with `aria-describedby` and `aria-invalid` wiring, focus on the first errored field in document order (or on the summary), and per-field clearing of stale server errors.
 - Live demo on GitHub Pages, a runnable example, and an install smoke test in a clean consumer project.
-
-[Unreleased]: https://github.com/afshinhaghighat/form-error-bridge/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/afshinhaghighat/form-error-bridge/releases/tag/v0.1.0

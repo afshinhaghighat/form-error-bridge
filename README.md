@@ -222,6 +222,10 @@ npm run demo:dev    # runs the demo locally at http://localhost:5173/form-error-
 
 Issues and PRs are welcome. If you're adding an adapter, please include a real response fixture in `test/fixtures/payloads.ts` and a detection test, and make sure its `match` doesn't claim other formats' payloads (the detection table test catches that).
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/form-error-bridge/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
